@@ -88,3 +88,4 @@ Built with ❤️ using React Router.
 # ai-resume-analyzer-mac
 # ai-resume-analyzer-mac
 # ai-resume-analyzer-mac
+# ai-resume-analyzer-mac
